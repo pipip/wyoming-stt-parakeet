@@ -18,18 +18,20 @@ docker run --name wyoming-parakeet -u 1000:1000 -p 10300:10300 -d ghcr.io/jpwood
 Alternatively, using _Docker compose_:
 ```yaml
 services:
-  wyoming-parakeet:
-    image: ghcr.io/jpwoodbu/wyoming-parakeet:latest
-    container_name: wyoming-parakeet
-    restart: unless-stopped
+  wyoming-stt-parakeet:
+    image: ghcr.io/pipip/wyoming-stt-parakeet:latest
+    container_name: Wyoming-STT-Parakeet
     ports:
       - "10300:10300"
     user: "1000:1000"
     volumes:
-      - models:/models
+      - $PWD/data_parakeet_models:/models
+    tmpfs:
+      - /tmp:rw,nosuid,size=16m
+    restart: unless-stopped
+    logging:
+      driver: journald
 
-volumes:
-  models:
 ```
 
 ## Setup without Docker
