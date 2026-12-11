@@ -24,7 +24,7 @@ MODEL_ID = "parakeet-tdt-0.6b-v3-onnx"
 _INFO = info.Info(
     asr=[
         info.AsrProgram(
-            name="Parakeet SST",
+            name="stt-parakeet",
             description="Parakeet transcription",
             attribution=info.Attribution(
                 name="Philipp Schroeder",
