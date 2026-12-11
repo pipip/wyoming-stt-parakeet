@@ -8,6 +8,7 @@ for me, the latency while running on the CPU is adequate.
 
 ## Fixes
 - Download model into a plain directory instead of the HF cache
+- Add all supported languages
 
 ## Quick start with Docker
 

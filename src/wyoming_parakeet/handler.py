@@ -24,14 +24,14 @@ MODEL_ID = "parakeet-tdt-0.6b-v3-onnx"
 _INFO = info.Info(
     asr=[
         info.AsrProgram(
-            name="Parakeet ASR",
+            name="Parakeet SST",
             description="Parakeet transcription",
             attribution=info.Attribution(
-                name="Jonathan Woodbury",
-                url="https://github.com/jpwoodbu/wyoming-parakeet",
+                name="Philipp Schroeder",
+                url="https://github.com/pipip/wyoming-stt-parakeet",
             ),
             installed=True,
-            version="0.0.1",
+            version="0.0.2",
             models=[
                 info.AsrModel(
                     name=MODEL_ID,
@@ -41,8 +41,10 @@ _INFO = info.Info(
                         url=f"https://huggingface.co/{REPO_ID}/{MODEL_ID}",
                     ),
                     installed=True,
-                    # TODO(jpwoodbu) Fill out this list of languages.
-                    languages=["en"],
+                    languages=[
+                      "bg", "hr", "cs", "da", "nl", "en", "et", "fi", "fr", "de", "el", "hu",
+                      "it", "lv", "lt", "mt", "pl", "pt", "ro", "sk", "sl", "es", "sv", "ru", "uk",
+                    ],
                     version="v3",
                 ),
             ]
