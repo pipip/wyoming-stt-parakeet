@@ -6,6 +6,9 @@ Home Assistant related commands, _e.g. "Turn off the light"_, are transcribed in
 about 200ms. I initially planned to have GPU support, but at this time, at least
 for me, the latency while running on the CPU is adequate.
 
+## Fixes
+- Download model into a plain directory instead of the HF cache
+
 ## Quick start with Docker
 
 ```sh
